@@ -86,7 +86,7 @@
 [![My Skills](https://skillicons.dev/icons?i=fastapi,postman,githubactions,docker)](https://skillicons.dev)
 -->
 ---
-
+<!--
 ## GitHub Analytics
 
 <p align="center">
@@ -97,3 +97,4 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=amanullah-naderi&theme=radical&hide_border=false" />
 </p>
+-->
