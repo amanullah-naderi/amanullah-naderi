@@ -8,7 +8,6 @@
 ---
 
 ## Tech Stack
-
 #### Languages
 ![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -76,11 +75,15 @@
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-Pipeline-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
+![Bitrix24](https://img.shields.io/badge/-Bitrix24-%232FC6F6?style=for-the-badge&logoColor=white)
 <!--
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+-->
+<!--
+[![My Skills](https://skillicons.dev/icons?i=fastapi,postman,githubactions,docker)](https://skillicons.dev)
 -->
 ---
 
