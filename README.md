@@ -1,14 +1,19 @@
-# Amanullah Naderi
-> Master-Student der Angewandten Informatik | AI · Full Stack · Cloud · Cybersecurity | Fachhochschule Erfurt
+### Hi, I'm Amanullah Naderi
+
+Master's student in Applied Computer Science at FH Erfurt, focusing on **AI, Full Stack Development, Cloud Infrastructure, and Cybersecurity**.
+
+- **Languages:** Python, TypeScript/JavaScript, Kotlin, Java, Swift, C++
+- **Full Stack & Mobile:** React, Vue.js, Node.js/Express, Quarkus, Flutter, Jetpack Compose, SwiftUI
+- **Cloud, DevOps & Data:** Docker, Kubernetes, CI/CD, Kafka, PostgreSQL, MongoDB, Prometheus/Grafana
+- **AI & Security:** OpenAI API, Computer Vision, Signed OTA Updates, JWT/HTTPS
 
 [![FH Erfurt](https://img.shields.io/badge/FH_Erfurt-111111?style=for-the-badge&logo=graduation-cap&logoColor=white)](https://www.fh-erfurt.de)
 [![AGS Erfurt](https://img.shields.io/badge/AGS_Erfurt-111111?style=for-the-badge&logo=school&logoColor=white)](https://www.ags-erfurt.de/de)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanullah-naderi)
 
----
-
+<!--
 ## Tech Stack
-<!-- #### Languages -->
+<!-- #### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -17,8 +22,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 
-
-<!-- #### Frameworks -->
+<!-- #### Frameworks 
 ![Vue.js](https://img.shields.io/badge/Vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
@@ -52,7 +56,7 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
 -->
-<!-- #### Embedded Systems -->
+<!-- #### Embedded Systems
 ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 
@@ -73,7 +77,7 @@
 -->
 
 <!-- #### DevOps & -->
-<!-- #### Tools -->
+<!-- #### Tools 
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
