@@ -1,6 +1,10 @@
 # Amanullah Naderi
 
-M.Sc. Applied Computer Science student at FH Erfurt, focused on full-stack development, cloud-native backends and AI applications. Interested in secure software development.
+M.Sc. Applied Computer Science student at FH Erfurt.
+
+[LinkedIn](https://www.linkedin.com/in/amanullah-naderi) · [Email](mailto:a.naderi0049@gmail.com)
+
+<!--
 
 - **Languages:** Python, TypeScript/JavaScript, Kotlin, Java, C++
 - **Backend & Frontend:** Node.js/Express, Quarkus, REST, React
@@ -8,9 +12,7 @@ M.Sc. Applied Computer Science student at FH Erfurt, focused on full-stack devel
 - **Cloud & DevOps:** Docker, Kubernetes, Git, Prometheus/Grafana
 - **AI:** OpenAI API (LLM integration), Computer Vision
 
-[LinkedIn](https://www.linkedin.com/in/amanullah-naderi) · a.naderi0049@gmail.com
-
-<!--
+, focused on full-stack development, cloud-native backends and AI applications. Interested in secure software development.
 ## Tech Stack
 <!-- #### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
