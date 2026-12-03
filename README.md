@@ -1,6 +1,6 @@
 ### Hi, I'm Amanullah Naderi
 
-Master's student in Applied Computer Science at FH Erfurt, focusing on **AI, Full Stack Development, Cloud Infrastructure, and Cybersecurity**.
+Master's student in Applied Computer Science at FH Erfurt, focusing on **AI, Cybersecurity, Cloud Infrastructure and Full Stack Development**.
 
 - **Languages:** Python, TypeScript/JavaScript, Kotlin, Java, Swift, C++
 - **Full Stack & Mobile:** React, Vue.js, Node.js/Express, Quarkus, Flutter, Jetpack Compose, SwiftUI
