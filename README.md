@@ -1,15 +1,14 @@
-### Hi, I'm Amanullah Naderi
+# Amanullah Naderi
 
-Master's student in Applied Computer Science at FH Erfurt, focusing on **AI, Cybersecurity, Cloud Infrastructure and Full Stack Development**.
+M.Sc. Applied Computer Science student at FH Erfurt, focused on full-stack development, cloud-native backends and AI applications. Interested in secure software development.
 
-- **Languages:** Python, TypeScript/JavaScript, Kotlin, Java, Swift, C++
-- **Full Stack & Mobile:** React, Vue.js, Node.js/Express, Quarkus, Flutter, Jetpack Compose, SwiftUI
-- **Cloud, DevOps & Data:** Docker, Kubernetes, CI/CD, Kafka, PostgreSQL, MongoDB, Prometheus/Grafana
-- **AI & Security:** OpenAI API, Computer Vision, Signed OTA Updates, JWT/HTTPS
+- **Languages:** Python, TypeScript/JavaScript, Kotlin, Java, C++
+- **Backend & Frontend:** Node.js/Express, Quarkus, REST, React
+- **Data & Messaging:** PostgreSQL, MongoDB, Kafka
+- **Cloud & DevOps:** Docker, Kubernetes, Git, Prometheus/Grafana
+- **AI:** OpenAI API (LLM integration), Computer Vision
 
-[![FH Erfurt](https://img.shields.io/badge/FH_Erfurt-111111?style=for-the-badge&logo=graduation-cap&logoColor=white)](https://www.fh-erfurt.de)
-[![AGS Erfurt](https://img.shields.io/badge/AGS_Erfurt-111111?style=for-the-badge&logo=school&logoColor=white)](https://www.ags-erfurt.de/de)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanullah-naderi)
+[LinkedIn](https://www.linkedin.com/in/amanullah-naderi) · a.naderi0049@gmail.com
 
 <!--
 ## Tech Stack
