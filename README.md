@@ -2,7 +2,6 @@
 
 M.Sc. Applied Computer Science student at FH Erfurt.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanullah-naderi)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a.naderi0049@gmail.com)
 
 <!--
@@ -16,7 +15,7 @@ M.Sc. Applied Computer Science student at FH Erfurt.
 , focused on full-stack development, cloud-native backends and AI applications. Interested in secure software development.
 
 [LinkedIn](https://www.linkedin.com/in/amanullah-naderi) · [Email](mailto:a.naderi0049@gmail.com)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanullah-naderi)
 ## Tech Stack
 <!-- #### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
