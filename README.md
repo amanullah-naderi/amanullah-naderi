@@ -1,6 +1,6 @@
 # Amanullah Naderi
 
-M.Sc. Applied Computer Science student at FH Erfurt.
+M.Sc. Student in Applied Computer Science at FH Erfurt
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a.naderi0049@gmail.com)
 
